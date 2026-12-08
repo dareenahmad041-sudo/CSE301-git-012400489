@@ -1,0 +1,3 @@
+SOLID
+Teamwork&timemanagement
+softwaredev
